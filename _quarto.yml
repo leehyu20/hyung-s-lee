@@ -2,6 +2,7 @@ project:
   type: website
   output-dir: _site
   resources:
+    - assets/Hyung_Suk_Lee_Academic_CV.pdf
     - posts/dsteele-overview/dsteele-move.mp4
     - posts/tsd-four-myths/media/*.mp4
     - posts/rigid-analytical-finite-beam/media/*.mp4

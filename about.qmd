@@ -14,6 +14,12 @@ Prior to joining Applied Research Associates (ARA), I worked with the Florida De
  
 I enjoy tackling problems that sit at the intersection of engineering mechanics, computation, experimentation, and real-world infrastructure applications—particularly problems for which conventional approaches are not enough.
 
+## Curriculum Vitae
+
+[Academic CV (PDF)](assets/Hyung_Suk_Lee_Academic_CV.pdf){.btn .btn-outline-primary target="_blank" rel="noopener"}
+
+*Updated December 2026*
+
 ## Professional profiles
 
 - [LinkedIn](https://www.linkedin.com/in/hyungsuklee/) — Professional profile, research updates, and technical posts

@@ -26,6 +26,7 @@ I develop mechanics-based computational models and numerical tools to study pave
 ::: {.hero-actions}
 [Explore Research](#featured-research){.btn .btn-primary .btn-lg}
 [Models & Software](#models-software){.btn .btn-outline-primary .btn-lg}
+[Academic CV (PDF)](assets/Hyung_Suk_Lee_Academic_CV.pdf){.btn .btn-outline-primary .btn-lg target="_blank" rel="noopener"}
 :::
 :::
 
